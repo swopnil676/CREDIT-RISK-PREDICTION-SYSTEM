@@ -1,39 +1,38 @@
-# Credit Risk Prediction System
+# 💳 Credit Risk Prediction System
 
 **An ML-powered web application for estimating loan default risk from applicant, financial, and credit-history information.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Application-Open-21c997?style=for-the-badge&logo=render)](https://credit-risk-prediction-system-1vdj.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/swopnil676/CREDIT-RISK-PREDICTION-SYSTEM)
 
-## Application Preview
+## 🖥️ Application Preview
 
-<img width="1195" height="907" alt="image" src="https://github.com/user-attachments/assets/5513107a-de0b-470a-b03f-4a1420319973" />
+<img width="1195" height="907" alt="image" src="https://github.com/user-attachments/assets/2c534532-845b-4e03-a27b-71d5f76954d0" />
 
-
-## Overview
+## 📌 Overview
 
 The Credit Risk Prediction System is a machine-learning-based web application that estimates the probability of a loan applicant defaulting on a loan.
 
 Users enter personal, employment, financial, loan, and credit-bureau details. The FastAPI backend validates the submitted data, passes it to the trained machine learning model, and returns a default probability and risk classification using a saved decision threshold.
 
-## Live Application
+## 🌐 Live Application
 
-https://credit-risk-prediction-system-1vdj.onrender.com
+[Open Live Application](https://credit-risk-prediction-system-1vdj.onrender.com)
 
-API Documentation: https://credit-risk-prediction-system-1vdj.onrender.com/docs
+[API Documentation](https://credit-risk-prediction-system-1vdj.onrender.com/docs)
 
-## Key Features
+## ✨ Key Features
 
-- Applicant information and financial details.
-- Loan amount, interest rate, grade and purpose.
-- Credit bureau history and previous default information.
-- Input validation using Pydantic.
-- Machine learning-based default probability prediction.
-- Threshold-based High Risk / Low Risk classification.
-- Interactive probability gauge and assessment dashboard.
-- Responsive frontend.
+- 👤 Applicant information and financial details.
+- 💰 Loan amount, interest rate, grade and purpose.
+- 📊 Credit bureau history and previous default information.
+- ✅ Input validation using Pydantic.
+- 🤖 Machine learning-based default probability prediction.
+- 🎯 Threshold-based High Risk / Low Risk classification.
+- 📈 Interactive probability gauge and assessment dashboard.
+- 📱 Responsive frontend.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Area | Technologies |
 |---|---|
@@ -46,7 +45,7 @@ API Documentation: https://credit-risk-prediction-system-1vdj.onrender.com/docs
 | Frontend | HTML, CSS, JavaScript |
 | Deployment | Render |
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 CREDIT-RISK-PREDICTION-SYSTEM/
@@ -68,7 +67,7 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 └── README.md
 ```
 
-## How It Works
+## ⚙️ How It Works
 
 1. Enter applicant details.
 2. Validate input using Pydantic.
@@ -81,7 +80,7 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 - Probability >= threshold: High Risk
 - Probability < threshold: Low Risk
 
-## Input Features
+## 📋 Input Features
 
 | Feature | Description |
 |---|---|
@@ -97,7 +96,7 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 | cb_person_default_on_file | Previous default indicator |
 | cb_person_cred_hist_length | Credit history length |
 
-## API Endpoints
+## 🔌 API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -105,7 +104,7 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 | POST | /predict | Loan default prediction |
 | GET | /docs | Swagger API documentation |
 
-### Example Prediction Request
+### 📨 Example Prediction Request
 
 ```json
 {
@@ -123,7 +122,7 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 }
 ```
 
-### Example Response
+### 📤 Example Response
 
 ```json
 {
@@ -136,16 +135,16 @@ CREDIT-RISK-PREDICTION-SYSTEM/
 
 *The numeric values above are placeholders.*
 
-## Run Locally
+## 🚀 Run Locally
 
-### 1. Clone Repository
+### 1️⃣ Clone Repository
 
 ```bash
 git clone https://github.com/swopnil676/CREDIT-RISK-PREDICTION-SYSTEM.git
 cd CREDIT-RISK-PREDICTION-SYSTEM
 ```
 
-### 2. Create Virtual Environment
+### 2️⃣ Create Virtual Environment
 
 **Windows:**
 
@@ -154,19 +153,19 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-### 3. Install Dependencies
+### 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run Application
+### 4️⃣ Run Application
 
 ```bash
 uvicorn main:app --reload
 ```
 
-### 5. Open in Browser
+### 5️⃣ Open in Browser
 
 - Application: http://127.0.0.1:8000
 - API Docs: http://127.0.0.1:8000/docs
@@ -174,7 +173,7 @@ uvicorn main:app --reload
 
 **Note:** Ensure `credit_risk_model.pkl` and `best_threshold.pkl` are present in the project root.
 
-## Deployment
+## ☁️ Deployment
 
 The project is configured for deployment on Render using `render.yaml`.
 
@@ -184,12 +183,16 @@ Start command:
 uvicorn main:app --host 0.0.0.0 --port $PORT
 ```
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This project is intended for educational and decision-support purposes. Predictions are estimates generated by a machine learning model and should not be treated as final lending decisions. Real-world credit decisions require appropriate validation, fairness assessment, privacy safeguards, and human oversight.
 
 ---
 
+<div align="center">
+
 **Built with Python, FastAPI, and Machine Learning.**
 
 [Live Application](https://credit-risk-prediction-system-1vdj.onrender.com) | [GitHub Repository](https://github.com/swopnil676/CREDIT-RISK-PREDICTION-SYSTEM)
+
+</div>
