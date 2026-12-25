@@ -2,7 +2,7 @@
 
 **An ML-powered web application for estimating loan default risk from applicant, financial, and credit-history information.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Application-Open-21c997?style=for-the-badge&logo=render)](https://credit-risk-prediction-system-1-6o9z.onrender.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Application-Open-21c997?style=for-the-badge&logo=render)](https://credit-risk-prediction-system-4-v455.onrender.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/swopnil676/CREDIT-RISK-PREDICTION-SYSTEM)
 
 ## 🖥️ Application Preview
@@ -17,9 +17,9 @@ Users enter personal, employment, financial, loan, and credit-bureau details. Th
 
 ## 🌐 Live Application
 
-[Open Live Application](https://credit-risk-prediction-system-1vdj.onrender.com)
+[Open Live Application](https://credit-risk-prediction-system-4-v455.onrender.com/)
 
-[API Documentation](https://credit-risk-prediction-system-1vdj.onrender.com/docs)
+[API Documentation](https://credit-risk-prediction-system-4-v455.onrender.com/docs)
 
 ## ✨ Key Features
 
