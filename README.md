@@ -7,7 +7,7 @@
 
 ## 🖥️ Application Preview
 
-<img width="1195" height="907" alt="image" src="https://github.com/user-attachments/assets/2c534532-845b-4e03-a27b-71d5f76954d0" />
+<img width="772" height="905" alt="image" src="https://github.com/user-attachments/assets/269efcfd-c83b-42e5-9c60-2d097efac609" />
 
 ## 📌 Overview
 
