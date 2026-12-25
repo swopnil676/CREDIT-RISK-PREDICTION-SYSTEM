@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Credit Ledger | Loan Risk Assessment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+  <div class="ambient ambient--one"></div>
+  <div class="ambient ambient--two"></div>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Credit Ledger home">
+        <span class="brand__icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5 27 9.7v12.6L16 28.5 5 22.3V9.7L16 3.5Z"/><path d="M10 16h12M16 10v12"/></svg>
+        </span>
+        <span><strong>credit<span>ledger</span></strong><small>RISK INTELLIGENCE</small></span>
+      </a>
+      <div class="topbar__right">
+        <span class="secure-label"><span class="secure-icon">✦</span> PRIVATE SESSION</span>
+        <div class="service-pill" id="apiStatus"><span class="dot" id="apiDot"></span><span id="apiStatusText">checking service…</span></div>
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero__copy">
+        <div class="eyebrow"><span></span> CREDIT DECISION SUPPORT</div>
+        <h1>Make every<br /><em>decision count.</em></h1>
+        <p>Enter an applicant's details to estimate their loan default risk with your machine learning model.</p>
+      </div>
+      <div class="hero-card" aria-label="Assessment overview">
+        <div class="hero-card__top"><span>ASSESSMENT WORKSPACE</span><span class="hero-card__spark">✳</span></div>
+        <div class="hero-card__metric"><strong>01</strong><span>Applicant<br />profile</span></div>
+        <div class="hero-card__line"></div>
+        <div class="hero-card__bottom"><span>MODEL-ASSISTED REVIEW</span><span class="hero-card__live"><i></i> READY</span></div>
+      </div>
+    </section>
+
+    <div class="section-heading">
+      <div><span class="section-kicker">APPLICATION DETAILS</span><h2>Applicant information</h2></div>
+      <span class="required-note"><b>*</b> Required fields</span>
+    </div>
+
+    <form class="ledger" id="riskForm" novalidate>
+      <div class="form-grid">
+        <fieldset class="ledger__section">
+          <legend><span class="step-number">01</span><span>Applicant profile</span></legend>
+          <p class="section-description">Basic details and current living situation.</p>
+          <div class="field-grid">
+            <div class="form-field"><label for="person_age">Age <b>*</b></label><div class="input-wrap"><input type="number" id="person_age" name="person_age" min="18" max="100" step="1" value="30" required /><span class="input-suffix">yrs</span></div></div>
+            <div class="form-field"><label for="person_emp_length">Employment length <b>*</b></label><div class="input-wrap"><input type="number" id="person_emp_length" name="person_emp_length" min="0" max="60" step="0.5" value="5" required /><span class="input-suffix">yrs</span></div></div>
+            <div class="form-field form-field--full"><label for="person_income">Annual income <b>*</b></label><div class="input-wrap"><span class="input-prefix">₹</span><input type="number" id="person_income" name="person_income" min="0" step="1000" value="600000" required /></div><small class="field-hint">Enter gross yearly income.</small></div>
+            <div class="form-field form-field--full"><label for="person_home_ownership">Home ownership <b>*</b></label><div class="input-wrap"><select id="person_home_ownership" name="person_home_ownership" required><option value="RENT">Renting</option><option value="MORTGAGE">Mortgage</option><option value="OWN">Owns outright</option><option value="OTHER">Other</option></select><span class="select-chevron">⌄</span></div></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="ledger__section">
+          <legend><span class="step-number">02</span><span>Loan request</span></legend>
+          <p class="section-description">Requested amount, purpose and pricing.</p>
+          <div class="field-grid">
+            <div class="form-field form-field--full"><label for="loan_amnt">Loan amount <b>*</b></label><div class="input-wrap"><span class="input-prefix">₹</span><input type="number" id="loan_amnt" name="loan_amnt" min="0" step="500" value="100000" required /></div></div>
+            <div class="form-field"><label for="loan_int_rate">Interest rate <b>*</b></label><div class="input-wrap"><input type="number" id="loan_int_rate" name="loan_int_rate" min="0" max="40" step="0.01" value="11.5" required /><span class="input-suffix">%</span></div></div>
+            <div class="form-field"><label for="loan_grade">Loan grade <b>*</b></label><div class="input-wrap"><select id="loan_grade" name="loan_grade" required><option value="A">Grade A</option><option value="B">Grade B</option><option value="C">Grade C</option><option value="D">Grade D</option><option value="E">Grade E</option><option value="F">Grade F</option><option value="G">Grade G</option></select><span class="select-chevron">⌄</span></div></div>
+            <div class="form-field form-field--full"><label for="loan_intent">Loan purpose <b>*</b></label><div class="input-wrap"><select id="loan_intent" name="loan_intent" required><option value="PERSONAL">Personal</option><option value="EDUCATION">Education</option><option value="MEDICAL">Medical</option><option value="VENTURE">Venture</option><option value="HOMEIMPROVEMENT">Home improvement</option><option value="DEBTCONSOLIDATION">Debt consolidation</option></select><span class="select-chevron">⌄</span></div></div>
+            <div class="form-field form-field--full"><label for="loan_percent_income">Loan-to-income ratio <b>*</b></label><div class="input-wrap"><input type="number" id="loan_percent_income" name="loan_percent_income" min="0" max="1" step="0.01" value="0.17" required /><span class="input-suffix">ratio</span></div><small class="field-hint" id="percentHint">Auto-calculated from income and loan amount. You can edit it.</small></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="ledger__section ledger__section--wide">
+          <legend><span class="step-number">03</span><span>Credit bureau history</span></legend>
+          <p class="section-description">Previous credit behaviour and length of credit history.</p>
+          <div class="field-grid field-grid--two">
+            <div class="form-field"><label for="cb_person_default_on_file">Previous default on file <b>*</b></label><div class="input-wrap"><select id="cb_person_default_on_file" name="cb_person_default_on_file" required><option value="N">No previous default</option><option value="Y">Previous default</option></select><span class="select-chevron">⌄</span></div></div>
+            <div class="form-field"><label for="cb_person_cred_hist_length">Credit history length <b>*</b></label><div class="input-wrap"><input type="number" id="cb_person_cred_hist_length" name="cb_person_cred_hist_length" min="0" max="60" step="1" value="6" required /><span class="input-suffix">yrs</span></div></div>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="submit-area">
+        <div class="submit-copy"><span class="submit-lock">⌑</span><span><strong>Ready to assess</strong><small>Your details are processed by the local prediction API.</small></span></div>
+        <button type="submit" id="submitBtn"><span class="btn-label">Run risk assessment</span><span class="btn-arrow" aria-hidden="true">↗</span><span class="btn-spinner" aria-hidden="true"></span></button>
+      </div>
+      <p class="error-note" id="errorNote" role="alert" hidden></p>
+    </form>
+
+    <section class="verdict" id="verdict" aria-live="polite" hidden>
+      <div class="verdict__heading"><div><span class="section-kicker">MODEL OUTPUT</span><h2>Risk assessment</h2></div><span class="result-tag">COMPLETED</span></div>
+      <div class="verdict__inner">
+        <div class="verdict__gauge"><svg viewBox="0 0 200 200" class="gauge"><circle class="gauge__track" cx="100" cy="100" r="86" /><circle class="gauge__fill" id="gaugeFill" cx="100" cy="100" r="86" /><line class="gauge__threshold" id="gaugeThreshold" x1="100" y1="14" x2="100" y2="30" /></svg><div class="gauge__readout"><span><span class="gauge__number" id="probNumber">0</span><span class="gauge__percent">%</span></span><span class="gauge__caption">DEFAULT PROBABILITY</span></div></div>
+        <div class="verdict__detail"><div class="stamp-wrap"><div class="stamp" id="stampBadge"><span id="stampText">LOW RISK</span></div></div><dl class="ledger-facts"><div><dt>Default probability</dt><dd id="factProb">—</dd></div><div><dt>Decision threshold</dt><dd id="factThreshold">—</dd></div><div><dt>Model verdict</dt><dd id="factResult">—</dd></div></dl></div>
+      </div>
+      <p class="verdict__disclaimer">This is a model estimate for decision support, not a final lending decision.</p>
+    </section>
+
+    <footer class="foot"><span>© CREDIT LEDGER</span><span>MODEL-ASSISTED UNDERWRITING <i></i> LOCAL SESSION</span></footer>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
